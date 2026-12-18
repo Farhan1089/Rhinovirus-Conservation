@@ -190,7 +190,7 @@ with ε², DSCF post-hoc, Holm correction, Spearman correlation, rarefaction and
 - **Cecilia Liang** — genome retrieval, deduplication and representative selection (Phase 1),
   per-species MUSCLE alignments, experimental comparator curation.
 
-Shared with permission. Submitted for BIOL 469, University of Waterloo, Fall 2026.
+Submitted for BIOL 469, University of Waterloo, Fall 2026.
 
 ## References
 
