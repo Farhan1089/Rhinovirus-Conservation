@@ -1,0 +1,23 @@
+name: rhinovirus-conservation
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - scipy
+  - biopython
+  - matplotlib
+  # alignment and phylogenetics
+  - muscle=5.3
+  - mafft=7.490
+  - iqtree=3.1.4
+  - cd-hit
+  # optional: used interactively rather than from these scripts
+  # - p2rank=2.6
+  #
+  # Not installable here:
+  #   AlphaFold 3  — run through AlphaFold Server (https://alphafoldserver.com)
+  #   ChimeraX     — desktop install, consumes the .defattr files from conservation_defattr.py
+  #   jamovi 2.7.41 — desktop install, used for the regional statistics
